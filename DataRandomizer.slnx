@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DataRandomizer/DataRandomizer.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DataRandomizer.Tests/DataRandomizer.Tests.csproj" />
+  </Folder>
+</Solution>
